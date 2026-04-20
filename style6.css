@@ -1,0 +1,141 @@
+.journ-1 {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top:0px;
+}
+
+.journ-2 {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.nav-livingroom {
+    position: absolute;
+    bottom: 550px;
+    right: 440px;
+}
+
+.nav-kitchen {
+    position: absolute;
+    bottom: 460px;
+    right: 450px;
+}
+
+.nav-bedroom {
+    position: absolute;
+    bottom: 360px;
+    right: 450px;
+}
+
+.nav-bathroom {
+    position: absolute;
+    bottom: 260px;
+    right: 450px;
+}
+
+.nav-porch {
+    position: absolute;
+    bottom: 160px;
+    right: 450px;
+}
+
+.porch {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.door {
+    position: absolute;
+    left: 450px;
+    bottom: 200px;
+    width: 200px;
+    height: 100px;
+}
+
+.livingroom {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.magicball {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.kitchen {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.poker {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.fridge {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.drawer {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.bathroom {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.sink {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.bedroom {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}
+
+.beddrawer {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style6.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>house inspection</title>
+<style>
+
+</style>
+</head>
+<body>
+    <div id="door" onclick="playSound()"></div>
+    <audio id="frontdoor">
+        <source src="doorknock.mp3" type="audio/mp3">
+    </audio>
+    <button onclick="document.getElementById('clickSound').play()">Play Sound</button>
+    <div class="porch">
+        <img src="porch.png" alt="porch" class="porch" usemap="#Pmap">
+        <map name="Pmap">
+            <area shape="rect" coords="670,574,927,138" alt="frontdoor" href="livingroom.htm">
+            <area shape="rect" coords="1201,734,1443,804" alt="exit" href="openjourn.htm">
+        </map>
+    </div>
+</body>
+</html>
